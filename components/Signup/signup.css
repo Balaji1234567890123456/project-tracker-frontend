@@ -1,0 +1,121 @@
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #9da4b4 0%, #dae1ec 100%);
+  padding: 20px;
+}
+
+.signup-form {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #111827;
+  margin-bottom: 25px;
+}
+
+.form-label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.input-field {
+  margin-top: 6px;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-field:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+  outline: none;
+}
+
+.select-field {
+  margin-top: 6px;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.select-field:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+  outline: none;
+}
+
+.form-button {
+  margin-top: 20px;
+  padding: 12px 0;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.form-button:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
+
+.signin-text {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #555;
+}
+
+.signin-link {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.signin-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 478px) {
+  .signup-form {
+    padding: 25px 20px;
+  }
+
+  .form-title {
+    font-size: 1.5rem;
+  }
+
+  .input-field,
+  .select-field {
+    font-size: 0.95rem;
+    padding: 9px 12px;
+  }
+
+  .form-button {
+    font-size: 0.95rem;
+    padding: 10px 0;
+  }
+}

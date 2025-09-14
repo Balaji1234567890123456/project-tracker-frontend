@@ -1,0 +1,65 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #1e40af;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.user-section:hover {
+  background-color: #1e3a8a;
+}
+
+.user-icon {
+  font-size: 1.1rem;
+}
+
+.user-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.link{
+    text-decoration: none;
+    color:white;
+}
+
+@media (max-width: 478px) {
+  .header {
+    
+    /* text-align: center; */
+    padding: 16px;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+
+  .user-section {
+    padding: 6px 10px;
+    gap: 6px;
+  }
+
+  .user-text {
+    font-size: 0.8rem;
+  }
+}

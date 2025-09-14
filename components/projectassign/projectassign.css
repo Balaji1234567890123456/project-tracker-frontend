@@ -1,0 +1,77 @@
+.project-assign-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.project-assign-heading {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.project-assign-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.project-assign-label {
+  font-size: 1rem;
+  color: #444;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.project-assign-input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.2s ease-in-out;
+}
+
+.project-assign-input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+.project-assign-btn {
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #4a90e2;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.project-assign-btn:hover {
+  background: #357abd;
+}
+
+/* ✅ Mobile responsiveness */
+@media (max-width: 768px) {
+  .project-assign-container {
+    padding: 15px;
+  }
+
+  .project-assign-heading {
+    font-size: 1.5rem;
+  }
+
+  .project-assign-input,
+  .project-assign-btn {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+}

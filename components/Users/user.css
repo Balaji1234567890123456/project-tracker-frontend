@@ -1,0 +1,68 @@
+.users-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.users-heading {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.users-table-wrapper {
+  overflow-x: auto; /* scrollable on mobile */
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.users-thead {
+  background-color: #4a90e2;
+}
+
+.users-th {
+  color:black;
+  font-weight: 600;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.users-tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.users-td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.users-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .users-table {
+    min-width: 100%;
+  }
+
+  .users-th, .users-td {
+    padding: 10px 8px;
+    font-size: 0.9rem;
+  }
+
+  .users-heading {
+    font-size: 1.5rem;
+  }
+}
